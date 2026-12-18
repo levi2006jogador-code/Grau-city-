@@ -1,0 +1,16 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Grau city",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Grau city",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "grau-city",
+  "description": "Acelere pelas ruas da cidade, mande o grau perfeito e desafie seus limites sobre duas rodas em Grau City!",
+  "categories": [
+    "games"
+  ]
+}
